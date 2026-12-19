@@ -1,0 +1,1 @@
+import{c as a,a as s}from"./_fetch.ikae3fqq.js";async function t(t){const e=a("/api/getSampleQuestion");e.searchParams.set("lang",t);const r=s(),n=await fetch(e,{headers:r,credentials:"include"}),c=await n.json();return Array.isArray(c)?c.flat():[]}export{t as f};

@@ -1,0 +1,1 @@
+const n={triggerOnSendMessage:function(n){n.meta?.isFirst&&e("conversation_start"),e("message_sent")},triggerOnClickCitation:function(n){e("side_panel_link_click")}};function e(n){window.dataLayer?.push({event:"ai_engagement",ai_action:n})}export{n as G};

@@ -1,0 +1,1 @@
+function n(){const n=new Headers({"Content-Type":"application/json"}),o=window.SYNO_AI_PAGE?.apiAccessToken;return o&&n.set("x-syno-ai-token",o),n}function o(n){const o=window.SYNO_AI_PAGE?.apiUrl??window.SYNO_AI?.apiUrl;if(!o)throw new Error("No base api rul");return new URL(n,o)}export{n as a,o as c};
